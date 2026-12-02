@@ -1,0 +1,18 @@
+title: מעבדת הלילה
+description: שני שיעורים קצרים על תחנת תצפית דמיונית.
+url: https://3strategy.github.io
+baseurl: /JekyllDemo
+locale: he
+direction: rtl
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+search: false
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+exclude:
+  - README.md
+
+atom_feed:
+  hide: true

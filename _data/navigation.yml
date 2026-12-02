@@ -1,0 +1,7 @@
+main:
+  - title: דף הבית
+    url: /
+  - title: יומן תצפיות
+    url: /lessons/observation-log/
+  - title: ספירת אותות
+    url: /lessons/count-signals/

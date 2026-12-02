@@ -1,0 +1,7 @@
+.page__content bdi > a {
+  overflow-wrap: anywhere;
+}
+
+.page__content bdi > code {
+  white-space: nowrap;
+}
