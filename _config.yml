@@ -16,3 +16,5 @@ exclude:
 
 atom_feed:
   hide: true
+
+copyright_url: /JekyllDemo/

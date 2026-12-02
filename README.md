@@ -7,6 +7,7 @@
 נדרשים Ruby 3.2, Bundler, וכלי הבנייה של Ruby להתקנת הרחבות מקומיות. מתוך תיקיית הפרויקט הריצו:
 
 ```sh
+bundle config set --local path vendor/bundle
 bundle install
 bundle exec jekyll serve
 ```

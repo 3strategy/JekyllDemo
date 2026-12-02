@@ -5,3 +5,8 @@
 .page__content bdi > code {
   white-space: nowrap;
 }
+
+.page__footer-copyright {
+  direction: ltr;
+  text-align: right;
+}
